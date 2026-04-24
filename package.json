@@ -1,0 +1,12 @@
+{
+  "name": "el-cienco-core",
+  "version": "1.0.0",
+  "description": "Sistem Pertahanan Abad 2310",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
